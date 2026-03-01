@@ -27,5 +27,4 @@ For more information about accessing the environment via VDI, VPN or sharing dat
 https://anapat44.github.io/nutanix-workshop/
 
 ***
-***
-[Next](https://github.com/anapat44/NKP-Workshop/wiki/2.-Infrastructure-Management)
+[Next](https://github.com/anapat44/NKP-Workshop/wiki/1.-NKP-Management-Cluster-with-Airgap)
