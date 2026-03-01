@@ -13,6 +13,6 @@ In this hands-on lab, you'll dive into a series of hands-on labs designed to hel
 * [User, Group and Access Control](https://github.com/anapat44/NKP-Workshop/wiki/5.-User,-Group-and-Access-Control)
 * [Onboard Application Catalog](https://github.com/anapat44/NKP-Workshop/wiki/6.-Onboard-Application-Catalog)
 * [Application Deployment](https://github.com/anapat44/NKP-Workshop/wiki/7.-Application-Deployment)
-* [Logging-Monitoring-Observe](url)
+* [Logging-Monitoring-Observe](https://github.com/anapat44/NKP-Workshop/wiki/8.-Logging%E2%80%90Monitoring%E2%80%90Observe)
 * [Upgrade Cluster](url)
 * [Custom Application Catalog (Optional)](url)
