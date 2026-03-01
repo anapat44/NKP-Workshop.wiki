@@ -5,25 +5,10 @@ In this hands-on lab, you'll dive into a series of hands-on labs designed to hel
 * Automation - Apply principles such as GitOps for managing infrastructure and application deployments at scale
 
 Agenda
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
+
 =================================================================
 HOSTED POC LAB - ACCESS INSTRUCTIONS
  Access to the Nutanix Hosted POC Lab environment is available via virtual desktops (Parallels/Frame) or via VPN.
  -------------------------
  Lab Access Methods
  -------------------------
- For more information about accessing the environment via VDI, VPN or sharing data with
- Nutanix, see the following content: 
- =================================================================
