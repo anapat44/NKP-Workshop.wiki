@@ -1,1 +1,18 @@
 Welcome to the NKP-Workshop wiki!
+
+In this hands-on lab, you'll dive into a series of hands-on labs designed to help you explore NKP’s powerful features and understand how it integrates seamlessly with Nutanix’s broader suite of services. The labs are organized into key focus areas:
+* Fundamentals - Familiarize yourself with basic NKP concepts such as management cluster, managed clusters, workspaces, projects, exposing your applications, and utilizing storage
+* Observability - Workloads cannot be deployed to production without monitoring and logging
+* Automation - Apply principles such as GitOps for managing infrastructure and application deployments at scale
+
+# **Agenda**
+* [NKP Management Cluster with Airgap](https://github.com/anapat44/NKP-Workshop/wiki/1.-NKP-Management-Cluster-with-Airgap)
+* [Infrastructure Management](url)
+* [Authentication & Federation](url)
+* [K8S Cluster Deployment](https://github.com/anapat44/NKP-Workshop/wiki/1.-NKP-Management-Cluster-with-Airgap)
+* [User, Group and Access Control](url)
+* [Onboard Application Catalog](url)
+* [Application Deployment](url)
+* [Logging-Monitoring-Observe](url)
+* [Upgrade Cluster](url)
+* [Custom Application Catalog (Optional)](url)
