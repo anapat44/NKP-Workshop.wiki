@@ -10,7 +10,7 @@ In this hands-on lab, you'll dive into a series of hands-on labs designed to hel
 * [Infrastructure Management](https://github.com/anapat44/NKP-Workshop/wiki/2.-Infrastructure-Management)
 * [Authentication & Federation](https://github.com/anapat44/NKP-Workshop/wiki/3.-Authentication-&-Federation)
 * [K8S Cluster Deployment](https://github.com/anapat44/NKP-Workshop/wiki/4.-K8S-Cluster-Deployment)
-* [User, Group and Access Control](url)
+* [User, Group and Access Control](https://github.com/anapat44/NKP-Workshop/wiki/5.-User,-Group-and-Access-Control)
 * [Onboard Application Catalog](url)
 * [Application Deployment](url)
 * [Logging-Monitoring-Observe](url)
