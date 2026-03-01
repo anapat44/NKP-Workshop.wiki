@@ -8,7 +8,7 @@ In this hands-on lab, you'll dive into a series of hands-on labs designed to hel
 ## Agenda
 * [NKP Management Cluster with Airgap](https://github.com/anapat44/NKP-Workshop/wiki/1.-NKP-Management-Cluster-with-Airgap)
 * [Infrastructure Management](https://github.com/anapat44/NKP-Workshop/wiki/2.-Infrastructure-Management)
-* [Authentication & Federation](url)
+* [Authentication & Federation](https://github.com/anapat44/NKP-Workshop/wiki/3.-Authentication-&-Federation)
 * [K8S Cluster Deployment](https://github.com/anapat44/NKP-Workshop/wiki/1.-NKP-Management-Cluster-with-Airgap)
 * [User, Group and Access Control](url)
 * [Onboard Application Catalog](url)
