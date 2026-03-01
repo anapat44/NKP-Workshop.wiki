@@ -1,1 +1,0 @@
-https://anapat44.github.io/nutanix-workshop/
