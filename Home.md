@@ -16,3 +16,10 @@ In this hands-on lab, you'll dive into a series of hands-on labs designed to hel
 * [Logging-Monitoring-Observe](https://github.com/anapat44/NKP-Workshop/wiki/8.-Logging%E2%80%90Monitoring%E2%80%90Observe)
 * [Upgrade Cluster](https://github.com/anapat44/NKP-Workshop/wiki/9.-Upgrade-Cluster)
 * [Custom Application Catalog (Optional)](https://github.com/anapat44/NKP-Workshop/wiki/10.-Custom-Application-Catalog-(Optional))
+
+## HOSTED POC LAB - ACCESS INSTRUCTIONS
+Access to the Nutanix Hosted POC Lab environment is available via virtual desktops (Parallels/Frame) or via VPN.
+### Lab Access Methods
+For more information about accessing the environment via VDI, VPN or sharing data with Nutanix, see the following content:
+https://anapat44.github.io/nutanix-workshop/
+
