@@ -15,4 +15,4 @@ In this hands-on lab, you'll dive into a series of hands-on labs designed to hel
 * [Application Deployment](https://github.com/anapat44/NKP-Workshop/wiki/7.-Application-Deployment)
 * [Logging-Monitoring-Observe](https://github.com/anapat44/NKP-Workshop/wiki/8.-Logging%E2%80%90Monitoring%E2%80%90Observe)
 * [Upgrade Cluster](https://github.com/anapat44/NKP-Workshop/wiki/9.-Upgrade-Cluster)
-* [Custom Application Catalog (Optional)](url)
+* [Custom Application Catalog (Optional)](https://github.com/anapat44/NKP-Workshop/wiki/10.-Custom-Application-Catalog-(Optional))
