@@ -11,6 +11,7 @@ In this hands-on lab, you'll dive into a series of hands-on labs designed to hel
 * [Authentication & Federation](https://github.com/anapat44/NKP-Workshop/wiki/3.-Authentication-&-Federation)
 * [K8S Cluster Deployment](https://github.com/anapat44/NKP-Workshop/wiki/4.-K8S-Cluster-Deployment)
 * [User, Group and Access Control](https://github.com/anapat44/NKP-Workshop/wiki/5.-User,-Group-and-Access-Control)
+* [Logging into Workload Clusters](https://github.com/anapat44/NKP-Workshop/wiki/6.-Logging-into-Workload-Clusters)
 * [Onboard Application Catalog](https://github.com/anapat44/NKP-Workshop/wiki/7.-Onboard-Application-Catalog)
 * [Application Deployment](https://github.com/anapat44/NKP-Workshop/wiki/8.-Application-Deployment)
 * [Logging-Monitoring-Observe](https://github.com/anapat44/NKP-Workshop/wiki/8.-Logging%E2%80%90Monitoring%E2%80%90Observe)
